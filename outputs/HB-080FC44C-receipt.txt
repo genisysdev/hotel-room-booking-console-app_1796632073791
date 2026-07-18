@@ -1,0 +1,22 @@
+==============================================
+             HOTEL BOOKING RECEIPT
+==============================================
+
+Booking ID       : HB-080FC44C
+Guest Name       : Vayu
+Phone Number     : 6387564486
+Email            : vayu@gmail.com
+
+Room Number      : 301
+Room Type        : Deluxe
+Check-In Date    : 2026-08-10
+Check-Out Date   : 2026-08-13
+Number of Nights : 3
+Number of Guests : 2
+Price Per Night  : Rs. 3500.00
+Total Amount     : Rs. 10500.00
+Booking Status   : CONFIRMED
+
+==============================================
+       Thank you for choosing our hotel!
+==============================================

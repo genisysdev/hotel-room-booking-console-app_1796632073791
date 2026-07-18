@@ -1,0 +1,57 @@
+# ==========================================
+# Hotel Room Booking Console App
+# Java Project .gitignore
+# ==========================================
+
+# Java compiled files
+*.class
+
+# Build directories
+bin/
+out/
+build/
+target/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# VS Code settings
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+
+# Java crash logs
+hs_err_pid*
+
+# Environment files
+.env
+.env.*
+
+# Keep project documentation and screenshots
+!screenshots/
+!docs/
+
+# Keep sample booking data and generated sample outputs
+!data/
+!outputs/
